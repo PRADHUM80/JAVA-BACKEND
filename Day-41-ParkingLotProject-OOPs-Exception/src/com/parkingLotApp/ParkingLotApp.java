@@ -30,7 +30,7 @@ public class ParkingLotApp {
 	                new Car("BR-03-3003"), exitTime);
 
 	        System.out.println("Next car parked in spot " + nextTicket.getSpotNumber());
-	    }
+	    
 	}
 
 }
